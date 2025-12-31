@@ -1,0 +1,20 @@
+{
+  "name": "¶W¯Å§õ­ð¡G¸UÀ¤ªQ­·¤j«_ÀI",
+  "short_name": "¶W¯Å§õ­ð",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "theme_color": "#3e2723",
+  "background_color": "#f0e6d2",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
